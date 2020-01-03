@@ -1,1 +1,0 @@
-[X分钟速成Y](https://learnxinyminutes.com/)
